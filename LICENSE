@@ -1,0 +1,19 @@
+VelaKey 新增模块及官方发行版使用说明
+
+本文件适用于本次新开发的 VelaKey 授权模块：
+velakey-sdk.js、license-browser.js，以及 background.js、content.js、
+popup.html、popup.css、popup.js、manifest.json 中新增的 VelaKey 授权集成、
+新增界面和新增说明文字。上述新增部分保留所有权利。
+
+持有有效授权的用户，可以按照官方使用说明运行 VelaKey 官方发行版。
+除适用法律或权利人另行许可外，不授予复制后重新分发上述新增模块、
+移除其授权校验后分发、再许可或将其作为自有软件发布的权利。
+
+上游部分的既有许可不受本文件限制。
+参考项目 havenicec/google-qr-sms-helper 的 MIT 许可证、版权声明和
+原始许可文本完整保存在 LICENSE.upstream。属于上游 MIT 授权范围的
+代码与材料，继续依据该 MIT 许可证使用、修改和分发；本文件不撤销、
+不收窄，也不替代上游已经授予的权利。请保留对应的版权和许可声明。
+
+本软件按现状提供，不保证 Google 账号登录、验证通过或任何产品资格。
+软件 CDK 授权仅用于本助手，不构成 Google 的账号或产品授权。
